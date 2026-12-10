@@ -2,7 +2,7 @@
 """Установка и запуск одной командой: python run.py
 
 Создаёт окружение, ставит Django и зависимости, создаёт .env и запускает сервер.
-С ключом --frontend заново собирает интерфейс Angular: для этого нужен Node.js 20 или новее.
+С ключом --frontend заново собирает интерфейс Angular: для этого нужен Node.js 22.22 или новее.
 """
 
 import argparse
@@ -28,7 +28,7 @@ def prepare_env(root: Path = ROOT) -> None:
 def build_frontend() -> None:
     npm = shutil.which("npm")
     if not npm:
-        sys.exit("Для --frontend нужен Node.js 20 или новее: https://nodejs.org. Без этого ключа используется готовая сборка.")
+        sys.exit("Для --frontend нужен Node.js 22.22 или новее: https://nodejs.org. Без этого ключа используется готовая сборка.")
     subprocess.run([npm, "ci"], cwd=ROOT / "frontend", check=True)
     subprocess.run([npm, "run", "build"], cwd=ROOT / "frontend", check=True)
 

@@ -6,6 +6,8 @@
 
 ## Как проверить за две минуты, без ключей
 
+Python: последний стабильный (сейчас 3.15.3), библиотеки последние, без закрепления версий.
+
 Нужны только Git и Python 3.11 или новее. Node.js не нужен: готовая сборка Angular лежит в репозитории. Одна команда создаёт окружение, ставит Django и зависимости, создаёт `.env` и запускает сервер:
 
 ```bash
@@ -56,7 +58,7 @@ python -m venv .venv
 .venv/bin/python manage.py runserver    # Windows: .venv\Scripts\python manage.py runserver
 ```
 
-Пересобрать интерфейс Angular (нужен Node.js 20 или новее): `python run.py --frontend`.
+Пересобрать интерфейс Angular (нужен Node.js 22.22 или новее): `python run.py --frontend`.
 
 ### Тесты
 
