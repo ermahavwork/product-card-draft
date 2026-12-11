@@ -68,6 +68,8 @@ python -m venv .venv
 
 Пересобрать интерфейс Angular (нужен Node.js 22.22 или новее): `python run.py --frontend`.
 
+Зависимости фронтенда последних версий, кроме TypeScript: он остаётся на 6.0. Компилятор Angular 22 (`@angular/compiler-cli` 22.3.3 и 22.4.0-next.1) требует `typescript >=6.0 <6.1`, потому что работает через программный API компилятора, а TypeScript 7.0 его не поставляет ([angular/angular#69719](https://github.com/angular/angular/issues/69719)).
+
 ### Тесты
 
 Работают без ключей и без сети:
